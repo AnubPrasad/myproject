@@ -1,6 +1,6 @@
 import {  useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { register } from "../services/authApi";
+import { register } from "../../services/authApi";
 
 function Register() {
     const [email, setEmail] = useState("");

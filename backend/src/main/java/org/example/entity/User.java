@@ -2,6 +2,9 @@ package org.example.entity;
 
 import jakarta.persistence.*;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Entity
 @Table(name = "users")
 public class User {
@@ -19,6 +22,8 @@ public class User {
 
     @Column(nullable = false)
     private String password;
+    @OneToMany(mappedBy="user")
+    private List<File> files=new ArrayList<>();
 
     public Long getId() {
         return id;
@@ -32,6 +37,13 @@ public class User {
         this.fullName = firstName;
     }
 
+    public List<File> getFiles() {
+        return files;
+    }
+
+    public void setFiles(List<File> files) {
+        this.files = files;
+    }
 
 
     public String getEmail() {

@@ -1,6 +1,6 @@
 import { type FormEvent, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { login } from "../services/authApi";
+import { login } from "../../services/authApi";
 
 function Login() {
 
